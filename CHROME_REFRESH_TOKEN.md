@@ -9,3 +9,9 @@ https://www.googleapis.com/auth/chromewebstore
 3. [Setting env actions](https://github.com/ePlus-DEV/google-cloud-skills-boost-helper/settings/secrets/actions)
 ![image](https://github.com/user-attachments/assets/ae4575ae-58a6-4440-98ab-04d194e64308)
 
+--------
+
+```
+https://accounts.google.com/o/oauth2/v2/auth/oauthchooseaccount?redirect_uri=https%3A%2F%2Fdevelopers.google.com%2Foauthplayground&prompt=consent&response_type=code&client_id=19177419784-3mp18lkm25jb8j3sf69b1luhcmo17f3p.apps.googleusercontent.com&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fchromewebstore&access_type=offline&service=lso&o2v=2&flowName=GeneralOAuthFlow
+```
+
