@@ -11,3 +11,4 @@ https://www.googleapis.com/auth/chromewebstore
 
 --------
 
+Client secrets JSON https://02f20-my.sharepoint.com/personal/admin_minhhoang_me/_layouts/15/download.aspx?UniqueId=49c415174121484e9f5bfae28126a1f9&e=CC3XS8
